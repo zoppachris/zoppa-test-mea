@@ -1,0 +1,32 @@
+.headerNav {
+    background: var(--primary);
+    padding: 15px 30px;
+}
+
+.headerNav nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profileWrapper {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.profileWrapper span {
+    font-weight: lighter;
+    color: white;
+}
+
+
+@media (max-width: 900px) {
+    .headerNav {
+        padding: 10px 15px;
+    }
+
+    .profileWrapper span {
+        display: none;
+    }
+}

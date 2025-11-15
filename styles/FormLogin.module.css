@@ -1,0 +1,58 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.subtitle {
+    color: #6b6b6b;
+    text-align: center;
+}
+
+.label {
+    color: #545454;
+    font-weight: 500;
+    font-size: small;
+}
+
+.input {
+    width: 100%;
+    padding: 18px 14px;
+    border: 1.5px solid #e6e6e6;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+    transition: box-shadow 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.input:focus {
+    border-color: #508bfe;
+    box-shadow: 0 4px 18px rgba(80, 139, 254, 0.08);
+    transform: translateY(-2px);
+}
+
+.passwordWrapper {
+    position: relative;
+    display: flex;
+}
+
+.showButton {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: var(--accent);
+    cursor: pointer;
+}
+
+.linkBtn {
+    width: fit-content;
+    background: none;
+    border: none;
+    color: var(--accent);
+    cursor: pointer;
+    padding: 0;
+    margin: 10px 0px;
+}
